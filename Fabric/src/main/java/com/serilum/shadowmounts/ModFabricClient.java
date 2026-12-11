@@ -1,6 +1,6 @@
 package com.serilum.shadowmounts;
 
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.shadowmounts.util.Reference;
 import net.fabricmc.api.ClientModInitializer;
 

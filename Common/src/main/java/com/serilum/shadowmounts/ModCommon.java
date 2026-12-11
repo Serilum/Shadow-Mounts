@@ -1,7 +1,7 @@
 package com.serilum.shadowmounts;
 
-import com.natamus.collective.functions.CreativeModeTabFunctions;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.functions.CreativeModeTabFunctions;
+import com.serilum.collective.services.Services;
 import com.serilum.shadowmounts.config.ConfigHandler;
 import com.serilum.shadowmounts.data.ShadowItems;
 import com.serilum.shadowmounts.item.ShadowSaddleItem;

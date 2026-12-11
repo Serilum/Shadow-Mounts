@@ -1,6 +1,6 @@
 package com.serilum.shadowmounts.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.shadowmounts.util.Reference;
 
 import java.util.Arrays;
